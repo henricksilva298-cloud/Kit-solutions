@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kt-solutions.vercel.app/sitemap.xml
